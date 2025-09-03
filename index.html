@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>guess number</title>
+
+</head>
+<body>
+    <h2 class="text">Guess the Number Game</h2>
+    
+    <input type="number" id="input" placeholder="Enter your guess" />
+    <button id="btn1">Guess</button>
+    <script>
+        // Set the correct number (can be randomized if you want)
+        // const correctNumber = 7;
+        // function checkGuess() {
+        //     const userGuess = parseInt(document.getElementById('guessInput').value);
+        //     if (userGuess === correctNumber) {
+        //         alert('You got it!');
+        //     } else {
+        //         alert('Sorry, not correct.');
+        //     }
+        // }
+        document.getElementById("btn1").onclick=function(){
+            let randomnumber=4;
+            let enternumber=document.getElementById("input").value;
+            if(enternumber==randomnumber){
+                alert("thanks! you got the number")
+            }else{
+               alert( "sorry you enter wrong number")
+            }
+        }.onclick=function(){
+            alert("done")
+                document.body.style.display="none"
+            }
+        
+    </script>
+</body>
+</html>
